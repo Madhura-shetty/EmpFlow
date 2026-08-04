@@ -132,16 +132,6 @@ empflow/
 
 ---
 
-## 📸 Screenshots
-
-> _Add screenshots of your running application here._
-
-| Dashboard | Employee List | Employee Details |
-|-----------|----------------|--------------------|
-| ![Dashboard](./screenshots/dashboard.png) | ![Employees](./screenshots/employees.png) | ![Details](./screenshots/details.png) |
-
----
-
 ## 🚀 Future Improvements
 
 - Authentication and role-based access (Admin / HR / Employee)
